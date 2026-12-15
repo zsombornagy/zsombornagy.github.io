@@ -7,44 +7,84 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <clipPath id="crt-aperture" clipPathUnits="objectBoundingBox">
+          <!-- The illustrated glass opening, normalized to the canvas bounds. -->
+          <path d="M.0099 .3573
+            C.0141 .2427 .0184 .1416 .0268 .1079 C.0367 .0719 .0607 .0584 .089 .0517
+            C.3136 .0045 .6243 -.0067 .8588 .0247
+            C.9336 .0315 .9661 .0337 .9816 .0719 C.9929 .1011 .9944 .2135 .9972 .3101
+            C1.0014 .5371 1.0014 .8157 .9901 .9079
+            C.9873 .9483 .9746 .9685 .9463 .9753
+            C.7288 1.0045 .3107 .9978 .0777 .9708
+            C.041 .9663 .0268 .9438 .0198 .8966
+            C.0071 .7933 0 .5416 .0099 .3573Z" />
+        </clipPath>
+    </defs>
+  </svg>
   <header>
-    <strong>Zsombor Nagy</strong>
-    <a href="https://zsombor42.dev/">Portfolio ↗</a>
+    <div class="wrap top">
+      <a class="brand" href="https://zsombor42.dev/"><strong>zsombor42.dev</strong></a>
+      <span class="issue-label">Issue #42</span>
+    </div>
   </header>
   <main>
-    <h1>Playground<span>.</span></h1>
-    <nav aria-label="Live projects">
-      <a href="/pirate-ship-maker/">
-        <img src="assets/pirate-ship-maker.webp" alt="">
-        <small aria-hidden="true">01</small>
-        <span>Pirate Ship Maker</span>
+    <section class="wrap stage">
+      <div class="intro">
+        <h1><span>Street</span><br><em><span>Football</span></em></h1>
+        <p>My son asked for a street football game. I built it for him with Claude.</p>
+        <div class="intro-links">
+          <a class="primary" href="/street-football/">Play now</a>
+          <a class="secondary" href="#projects">More projects</a>
+        </div>
+      </div>
+      <a class="crt-monitor" href="/street-football/" aria-label="Play Street Football">
+        <div class="screen" aria-hidden="true">
+          <strong>STREET<br>FOOTBALL</strong>
+          <span>▶ PRESS START</span>
+        </div>
       </a>
-      <a href="/escape-from-barnacle-bay/">
-        <img src="assets/escape-from-barnacle-bay.webp" alt="">
-        <small aria-hidden="true">02</small>
-        <span>Escape from Barnacle Bay</span>
-      </a>
-      <a href="/retro-football/">
-        <img src="assets/retro-football.webp" alt="">
-        <small aria-hidden="true">03</small>
-        <span>Pixel Pitch</span>
-      </a>
-      <a href="/hearthline/">
-        <img src="assets/hearthline.webp" alt="">
-        <small aria-hidden="true">04</small>
-        <span>Hearthline</span>
-      </a>
-      <a href="/swift-game/">
-        <img src="assets/swift-game.webp" alt="">
-        <small aria-hidden="true">05</small>
-        <span>Emberwick</span>
-      </a>
-      <a href="/autumn-wanderer/">
-        <img src="assets/autumn-wanderer.webp" alt="">
-        <small aria-hidden="true">06</small>
-        <span>Autumn Wanderer</span>
-      </a>
-    </nav>
+    </section>
+    <section class="wrap block" id="projects">
+      <h2 class="ruled">More projects</h2>
+      <div class="grid">
+        <a class="card" href="/pirate-ship-maker/">
+          <img src="assets/pirate-ship-maker.webp" alt="">
+          <h3>Pirate Ship Maker</h3>
+          <p>Design a pirate ship in your browser and download a model you can 3D print.</p>
+        </a>
+        <a class="card" href="/escape-from-barnacle-bay/">
+          <img src="assets/escape-from-barnacle-bay.webp" alt="">
+          <h3>Escape from Barnacle Bay</h3>
+          <p>Help a stranded ship’s cook get off the island in a short pixel-art pirate adventure.</p>
+        </a>
+        <a class="card" href="/retro-football/">
+          <img src="assets/retro-football.webp" alt="">
+          <h3>Pixel Pitch</h3>
+          <p>Top-down arcade football for up to four players, with two commentators calling the match.</p>
+        </a>
+        <a class="card" href="/hearthline/">
+          <img src="assets/hearthline.webp" alt="">
+          <h3>Hearthline</h3>
+          <p>Draw rooms, furnish up to four storeys, shape the garden, then walk through the house.</p>
+        </a>
+        <a class="card" href="/swift-game/">
+          <img src="assets/swift-game.webp" alt="">
+          <h3>Emberwick</h3>
+          <p>Search the island for three embers to rekindle the Great Lantern.</p>
+        </a>
+        <a class="card" href="/autumn-wanderer/">
+          <img src="assets/autumn-wanderer.webp" alt="">
+          <h3>Autumn Wanderer</h3>
+          <p>Walk through an autumn valley built entirely in code, with no engine and no asset files.</p>
+        </a>
+      </div>
+    </section>
   </main>
+  <footer class="wrap">
+    <strong>Zsombor Nagy</strong>
+    <a href="https://zsombor42.dev/">View portfolio ↗</a>
+  </footer>
 </body>
 </html>
